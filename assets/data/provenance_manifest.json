@@ -1,0 +1,69 @@
+{
+  "snapshot_date": "2026-12-19T10:34:58.108644Z",
+  "pilot_region": "Charminar Old City, Hyderabad (17.3616, 78.4747)",
+  "datasets": [
+    {
+      "id": "wikipedia_wikidata",
+      "name": "Wikipedia REST & Wikidata Claims",
+      "source": "Wikimedia Foundation (en.wikipedia.org / wikidata.org)",
+      "license": "CC BY-SA 4.0 / CC0",
+      "fetched_at": "2026-12-19T10:34:58.108644Z",
+      "record_count": 11,
+      "feeds_scores": [
+        "Cultural Value (stories)",
+        "Risk (building_age_years from P571)"
+      ],
+      "data_type": "REAL"
+    },
+    {
+      "id": "wikimedia_commons",
+      "name": "Wikimedia Commons Historic Imagery",
+      "source": "commons.wikimedia.org (local thumbnails cached)",
+      "license": "Per-item CC / Public Domain (stored per story)",
+      "fetched_at": "2026-12-19T10:34:58.108644Z",
+      "record_count": 11,
+      "feeds_scores": [
+        "Discover Then-vs-Now",
+        "Archival Citations"
+      ],
+      "data_type": "REAL"
+    },
+    {
+      "id": "osm_overpass",
+      "name": "OpenStreetMap Overpass Heritage Tags",
+      "source": "overpass-api.de",
+      "license": "ODbL 1.0",
+      "fetched_at": "2026-12-19T10:34:58.108644Z",
+      "record_count": 0,
+      "feeds_scores": [
+        "Risk (start_date building age when present; missing = unknown)"
+      ],
+      "data_type": "REAL"
+    },
+    {
+      "id": "bhuvan_intach_template",
+      "name": "ISRO Bhuvan Flood & INTACH/GHMC Listing Import Template",
+      "source": "Importable via Admin Municipal CSV (assets/data/municipal_import_template.csv)",
+      "license": "Open Government Data / Institutional",
+      "fetched_at": "2026-12-19T10:34:58.108644Z",
+      "record_count": 0,
+      "feeds_scores": [
+        "Risk (flood_exposure, demolition_permits, redevelopment_plan, structural_condition, urban_pressure)"
+      ],
+      "data_type": "TEMPLATE"
+    },
+    {
+      "id": "demo_scenario",
+      "name": "Charminar Pilot Demo Scenario (Simulated Municipal & Oral History)",
+      "source": "Preloaded ECHOSCAPE Pilot Scenario (tagged DEMO SCENARIO everywhere)",
+      "license": "Demo Scenario (CC0)",
+      "fetched_at": "2026-12-19T10:34:58.108644Z",
+      "record_count": 12,
+      "feeds_scores": [
+        "Risk (permits/plan/structure/flood/pressure)",
+        "Cultural Value (30 oral memories, votes, visits)"
+      ],
+      "data_type": "DEMO SCENARIO"
+    }
+  ]
+}

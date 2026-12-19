@@ -1,0 +1,164 @@
+{
+  "scenario_label": "DEMO SCENARIO",
+  "description": "Preloaded Charminar Old City pilot scenario for municipal risk signals and community memories where no open dataset exists. Toggleable via 'Show demo scenario data'.",
+  "place_scenarios": {
+    "Charminar": {
+      "zone_target": "red",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.72,
+      "structural_condition": 0.58,
+      "flood_exposure": 0.25,
+      "urban_pressure": 0.92,
+      "visits_count": 320,
+      "votes_count": 88
+    },
+    "Laad Bazaar": {
+      "zone_target": "red",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.85,
+      "structural_condition": 0.74,
+      "flood_exposure": 0.30,
+      "urban_pressure": 0.95,
+      "visits_count": 210,
+      "votes_count": 64
+    },
+    "Osmania General Hospital": {
+      "zone_target": "red",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.95,
+      "structural_condition": 0.88,
+      "flood_exposure": 0.65,
+      "urban_pressure": 0.80,
+      "visits_count": 145,
+      "votes_count": 72
+    },
+    "Makkah Masjid, Hyderabad": {
+      "zone_target": "green",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.15,
+      "structural_condition": 0.28,
+      "flood_exposure": 0.20,
+      "urban_pressure": 0.45,
+      "visits_count": 260,
+      "votes_count": 70
+    },
+    "Chowmahalla Palace": {
+      "zone_target": "green",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.10,
+      "structural_condition": 0.22,
+      "flood_exposure": 0.15,
+      "urban_pressure": 0.35,
+      "visits_count": 240,
+      "votes_count": 61
+    },
+    "Salar Jung Museum": {
+      "zone_target": "green",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.12,
+      "structural_condition": 0.18,
+      "flood_exposure": 0.40,
+      "urban_pressure": 0.38,
+      "visits_count": 290,
+      "votes_count": 58
+    },
+    "Moazzam Jahi Market": {
+      "zone_target": "orange",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.62,
+      "structural_condition": 0.60,
+      "flood_exposure": null,
+      "urban_pressure": 0.85,
+      "visits_count": 18,
+      "votes_count": 6
+    },
+    "Musi River (India)": {
+      "zone_target": "orange",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.78,
+      "structural_condition": null,
+      "flood_exposure": 0.92,
+      "urban_pressure": 0.88,
+      "visits_count": 14,
+      "votes_count": 5
+    },
+    "Purani Haveli": {
+      "zone_target": "orange",
+      "demolition_permits": 1,
+      "redevelopment_plan": 0.55,
+      "structural_condition": 0.68,
+      "flood_exposure": 0.25,
+      "urban_pressure": 0.70,
+      "visits_count": 12,
+      "votes_count": 4
+    },
+    "The Nizam's Museum": {
+      "zone_target": "green",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.15,
+      "structural_condition": 0.25,
+      "flood_exposure": 0.15,
+      "urban_pressure": 0.30,
+      "visits_count": 260,
+      "votes_count": 70
+    },
+    "Falaknuma Palace": {
+      "zone_target": "grey",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.05,
+      "structural_condition": 0.15,
+      "flood_exposure": 0.10,
+      "urban_pressure": 0.20,
+      "visits_count": 28,
+      "votes_count": 9
+    },
+    "Telangana High Court": {
+      "zone_target": "grey",
+      "demolition_permits": 0,
+      "redevelopment_plan": 0.12,
+      "structural_condition": 0.24,
+      "flood_exposure": 0.45,
+      "urban_pressure": 0.32,
+      "visits_count": 19,
+      "votes_count": 5
+    }
+  },
+  "memories": [
+    {"id":"demo-m1","place_name":"Charminar","owner_id":"u-contributor","owner_display_name":"Lakshmi Narayana","language":"te-IN","generation":"1950s","visibility":"public","text_original":"1968లో వరదల తర్వాత చార్మినార్ తూర్పు ఆర్చ్ దగ్గర గాజుల దుకాణాల పునరుద్ధరణ జరిగింది.","text_en":"After the 1968 rains, the bangle market arches on the eastern side of Charminar were restored with lime plaster.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m2","place_name":"Charminar","owner_id":"u-citizen","owner_display_name":"Farooq Ahmed","language":"hi-IN","generation":"1960s","visibility":"public","text_original":"1974 में सड़क चौड़ीकरण के दौरान चारमीनार के पूर्वी मेहराब की मरम्मत की गई थी।","text_en":"In 1974 during road widening, the eastern arch of Charminar underwent repair and shopfronts shifted inward.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m3","place_name":"Charminar","owner_id":"u-contributor","owner_display_name":"Srinivas Rao","language":"en-IN","generation":"1970s","visibility":"public","text_original":"As children we bought Irani chai at 5 AM while the minarets echoed the morning call.","text_en":"As children we bought Irani chai at 5 AM while the minarets echoed the morning call.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m4","place_name":"Charminar","owner_id":"u-citizen","owner_display_name":"Padma Devi","language":"te-IN","generation":"1940s","visibility":"public","text_original":"నాన్నగారు ప్రతి సంక్రాంతికి చార్మినార్ దగ్గర ఇత్తడి దీపాలు కొనేవారు.","text_en":"My father bought brass lamps near Charminar every Sankranti festival in the late 1940s.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m5","place_name":"Charminar","owner_id":"u-contributor","owner_display_name":"Zainab Begum","language":"hi-IN","generation":"1980s","visibility":"nearby","text_original":"रमज़ान की रातों में चारमीनार के पास चूड़ियों की चमक दूर से दिखती थी।","text_en":"During Ramadan nights in the 1980s, the glow of lacquer bangles near Charminar could be seen from afar.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m6","place_name":"Charminar","owner_id":"u-contributor","owner_display_name":"Karthik Reddy","language":"en-IN","generation":"1990s","visibility":"public","text_original":"My uncle Ramesh photographed the pedestrianization trials around Charminar in 1998.","text_en":"My uncle Ramesh photographed the pedestrianization trials around Charminar in 1998.","sensitive":false,"consent_required":true,"consent_confirmed":false,"named_people":["Ramesh"],"status":"pending"},
+    {"id":"demo-m7","place_name":"Charminar","owner_id":"u-citizen","owner_display_name":"Anonymous","language":"en-IN","generation":"1960s","visibility":"anonymous","text_original":"During the 1969 communal tension, elders closed the wooden shutters for three days to protect neighbours.","text_en":"During the 1969 communal tension, elders closed the wooden shutters for three days to protect neighbours.","sensitive":true,"sensitive_categories":["communal"],"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m8","place_name":"Charminar","owner_id":"u-contributor","owner_display_name":"Anitha Kumari","language":"te-IN","generation":"2000s","visibility":"public","text_original":"వర్షాకాలంలో పాత కట్టడాలపై సున్నం రాలుతున్న దృశ్యం ఇప్పుడు స్పష్టంగా కనిపిస్తోంది.","text_en":"During monsoon today, lime mortar flaking on the surrounding facades is clearly visible.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m9","place_name":"Laad Bazaar","owner_id":"u-contributor","owner_display_name":"Shabana Sultana","language":"hi-IN","generation":"1950s","visibility":"public","text_original":"लाड़ बाज़ार में हमारी तीसरी पीढ़ी लाख की चूड़ियाँ बना रही है।","text_en":"In Laad Bazaar, our third generation has been crafting lacquer bangles by hand over charcoal braziers.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m10","place_name":"Laad Bazaar","owner_id":"u-citizen","owner_display_name":"Venkatesh Goud","language":"te-IN","generation":"1960s","visibility":"public","text_original":"లాడ్ బజార్‌లో పెళ్లిళ్ల సీజన్‌లో రాత్రి పన్నెండు గంటల వరకు సందడి ఉండేది.","text_en":"During wedding season in Laad Bazaar, the lane stayed bustling with musicians and shoppers until midnight.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m11","place_name":"Laad Bazaar","owner_id":"u-contributor","owner_display_name":"Meera Joshi","language":"en-IN","generation":"1980s","visibility":"public","text_original":"Every carved wooden balcony above the bangle shops had cool clay pots lined up in summer.","text_en":"Every carved wooden balcony above the bangle shops had cool clay pots lined up in summer.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m12","place_name":"Laad Bazaar","owner_id":"u-citizen","owner_display_name":"Imran Khan","language":"hi-IN","generation":"1990s","visibility":"public","text_original":"पुरानी लकड़ी की छतें अब कंक्रीट से बदली जा रही हैं।","text_en":"Many old timber ceilings are now being replaced with concrete slabs due to commercial pressure.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m13","place_name":"Laad Bazaar","owner_id":"u-contributor","owner_display_name":"Swapna Varma","language":"te-IN","generation":"1970s","visibility":"public","text_original":"మా అమ్మమ్మ ఇక్కడ ముత్యాల హారాలు మరియు గాజులు కొనుగోలు చేసేవారు.","text_en":"My grandmother always bought pearl strands and bridal bangles from the second lane here.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m14","place_name":"Laad Bazaar","owner_id":"u-citizen","owner_display_name":"Raza Ali","language":"en-IN","generation":"1940s","visibility":"public","text_original":"Attar bottles in cut-glass decanters scented the entire western entrance of the bazaar.","text_en":"Attar bottles in cut-glass decanters scented the entire western entrance of the bazaar.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m15","place_name":"Osmania General Hospital","owner_id":"u-contributor","owner_display_name":"Dr. Harishankar","language":"en-IN","generation":"1960s","visibility":"public","text_original":"The Indo-Saracenic domes kept the wards remarkably cool even before air conditioning existed.","text_en":"The Indo-Saracenic domes kept the wards remarkably cool even before air conditioning existed.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m16","place_name":"Osmania General Hospital","owner_id":"u-citizen","owner_display_name":"Satyavati Devi","language":"te-IN","generation":"1970s","visibility":"public","text_original":"ఉస్మానియా ఆసుపత్రి పాత భవనం పేదలకు ఎంతో ఆశ్రయం ఇచ్చింది, దీన్ని కాపాడాలి.","text_en":"The old Osmania Hospital building served thousands of families; its heritage arches must be preserved.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m17","place_name":"Osmania General Hospital","owner_id":"u-contributor","owner_display_name":"Nadeemullah","language":"hi-IN","generation":"1980s","visibility":"public","text_original":"नदी के किनारे बना यह भवन अब जर्जर स्थिति में है और तुरंत मरम्मत चाहता है।","text_en":"This riverfront heritage building is in fragile structural condition and urgently needs conservation.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m18","place_name":"The Nizam's Museum","owner_id":"u-citizen","owner_display_name":"Salim Qureshi","language":"hi-IN","generation":"1950s","visibility":"public","text_original":"मक्का मस्जिद के आंगन में कबूतरों को दाना डालना सुबह की रस्म थी।","text_en":"Feeding pigeons in the granite courtyard of Mecca Masjid was a quiet morning ritual.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m19","place_name":"The Nizam's Museum","owner_id":"u-contributor","owner_display_name":"Rajeshwari","language":"te-IN","generation":"1970s","visibility":"public","text_original":"ఇక్కడి గ్రానైట్ రాతి స్తంభాల శిల్పకళ అద్భుతంగా ఉంటుంది.","text_en":"The carved granite pillars and cool stone courtyard remain a marvel of Deccan stonework.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m20","place_name":"The Nizam's Museum","owner_id":"u-citizen","owner_display_name":"Amina Bi","language":"en-IN","generation":"1990s","visibility":"public","text_original":"Our school heritage walk always paused by the royal tombs beside the southern wall.","text_en":"Our school heritage walk always paused by the royal tombs beside the southern wall.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m21","place_name":"The Nizam's Museum","owner_id":"u-contributor","owner_display_name":"Prakash Rao","language":"en-IN","generation":"1960s","visibility":"public","text_original":"The single-block granite arches were hauled from nearby quarries centuries ago.","text_en":"The single-block granite arches were hauled from nearby quarries centuries ago.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m22","place_name":"The Nizam's Museum","owner_id":"u-citizen","owner_display_name":"Tariq Anwar","language":"hi-IN","generation":"1980s","visibility":"public","text_original":"शाम की रोशनी में मस्जिद की मेहराबें सुनहरी दिखती हैं।","text_en":"In the late afternoon light, the masjid arches glow like warm gold.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m23","place_name":"Chowmahalla Palace","owner_id":"u-contributor","owner_display_name":"Nandini Rao","language":"en-IN","generation":"1970s","visibility":"public","text_original":"The Khilwat Mubarak chandeliers lit up during the 2005 conservation reopening.","text_en":"The Khilwat Mubarak chandeliers lit up during the 2005 conservation reopening.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m24","place_name":"Chowmahalla Palace","owner_id":"u-citizen","owner_display_name":"Bhaskaramma","language":"te-IN","generation":"1950s","visibility":"public","text_original":"చౌమహల్లా ప్యాలెస్ తోటలలో ఒకప్పుడు పురాతన ఫౌంటెన్లు నిరంతరం ప్రవహించేవి.","text_en":"In the Chowmahalla gardens, the stone fountains used to flow continuously in the 1950s.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m25","place_name":"Chowmahalla Palace","owner_id":"u-contributor","owner_display_name":"Aslam Siddiqui","language":"hi-IN","generation":"1980s","visibility":"public","text_original":"पुराने दफ्तर-ए-माल के रिकॉर्ड आज भी इस शहर की कहानी कहते हैं।","text_en":"The old archive rooms here still preserve the administrative memory of the city.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m26","place_name":"Salar Jung Museum","owner_id":"u-citizen","owner_display_name":"Deepak Kulkarni","language":"en-IN","generation":"1960s","visibility":"public","text_original":"We waited every hour at 11:55 AM just to watch the mechanical wooden clock chime.","text_en":"We waited every hour at 11:55 AM just to watch the mechanical wooden clock chime.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m27","place_name":"Salar Jung Museum","owner_id":"u-contributor","owner_display_name":"Kavitha Sharma","language":"hi-IN","generation":"1970s","visibility":"public","text_original":"वील्ड रेबेका की मूर्ति देखने के लिए स्कूल से पूरा समूह पैदल आता था।","text_en":"Our entire school group walked across the Musi bridge to see the Veiled Rebecca sculpture.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m28","place_name":"Salar Jung Museum","owner_id":"u-citizen","owner_display_name":"Subba Rao","language":"te-IN","generation":"1980s","visibility":"public","text_original":"సాలార్ జంగ్ మ్యూజియం గ్రంథాలయంలో అరుదైన తెలుగు, ఉర్దూ తాళపత్ర గ్రంథాలు ఉన్నాయి.","text_en":"The museum library holds rare Telugu and Urdu manuscripts from the Deccan.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+
+    {"id":"demo-m29","place_name":"Moazzam Jahi Market","owner_id":"u-contributor","owner_display_name":"Gopal Krishna","language":"te-IN","generation":"1960s","visibility":"public","text_original":"మొజాంజాహీ మార్కెట్ గడియార స్తంభం దగ్గర ఫలూదా ఐస్‌క్రీం తినడం మర్చిపోలేని జ్ఞాపకం.","text_en":"Eating hand-churned ice cream under the Moazzam Jahi clock tower was an unforgettable evening ritual.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"},
+    {"id":"demo-m30","place_name":"Musi River (India)","owner_id":"u-citizen","owner_display_name":"Ramulu","language":"te-IN","generation":"1950s","visibility":"public","text_original":"మూసీ నది ఒడ్డున ఉన్న పురాతన ఇమ్లీబన్ చెట్లు మరియు మెట్ల ఘాట్ ఇప్పుడు ఆక్రమణకు గురవుతున్నాయి.","text_en":"The old tamarind groves and stone steps along the Musi riverbanks are rapidly disappearing under urban pressure.","sensitive":false,"consent_required":false,"consent_confirmed":true,"status":"approved"}
+  ]
+}
